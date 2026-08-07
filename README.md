@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi there 👋, I'm Amogh Mani Tripathi
 
-<!--
-**Hero989194/Hero989194** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-Year B.Tech CSE (AI & ML)
 
-Here are some ideas to get you started:
+🏫 JSS University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 🌱 Currently learning Python, Git and AI
+- 🤖 Interested in Machine Learning
+- 🚀 Participating in Hackathons
+- 🔭 Building Arduino and AI Projects
+
+## Skills
+
+- Python
+- Arduino
+- C (Learning)
+- Git & GitHub
+
+## Current Goals
+
+- Complete 100 LeetCode Problems
+- Build 10 AI Projects
+- Contribute to Open Source
+
+## Connect with Me
+
+LinkedIn (Coming Soon)
+
+Portfolio (Coming Soon)
