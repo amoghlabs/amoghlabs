@@ -26,6 +26,4 @@
 
 ## Connect with Me
 
-LinkedIn (Coming Soon)
-
-Portfolio (Coming Soon)
+LinkedIn https://www.linkedin.com/in/amogh-mani-tripathi-220646429/
